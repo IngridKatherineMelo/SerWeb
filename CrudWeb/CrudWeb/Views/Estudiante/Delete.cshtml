@@ -1,0 +1,19 @@
+﻿@model CrudWeb.Models.Estudiante
+
+<h3>¿Estás seguro de que quieres borrar este estudiante?</h3>
+<div>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">Nombre</dt>
+        <dd class="col-sm-10">@Model.Nombre</dd>
+
+        <dt class="col-sm-2">Matrícula</dt>
+        <dd class="col-sm-10">@Model.Matricula</dd>
+    </dl>
+
+    <form asp-action="Delete">
+        <input type="hidden" asp-for="Id" />
+        <input type="submit" value="Borrar" class="btn btn-danger" /> |
+        <a asp-action="Index">Cancelar</a>
+    </form>
+</div>

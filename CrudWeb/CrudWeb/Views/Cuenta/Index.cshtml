@@ -1,0 +1,35 @@
+﻿@model IEnumerable<CrudWeb.Models.CuentaBancaria>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between mb-3">
+        <h2>🏦 Cuentas Bancarias</h2>
+        <div>
+            <a asp-controller="Persona" asp-action="Index" class="btn btn-secondary">Volver a Personas</a>
+            <a asp-action="Create" class="btn btn-success"> + Abrir Nueva Cuenta</a>
+        </div>
+    </div>
+
+    <table class="table table-bordered shadow-sm">
+        <thead class="table-dark">
+            <tr>
+                <th>Dueño</th>
+                <th>Saldo</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model) {
+                <tr>
+                    <td>@item.Persona?.Nombre</td>
+                    <td>@item.Saldo.ToString("C")</td>
+                    <td>
+                        <a asp-action="Transaccion" asp-route-id="@item.Id" class="btn btn-info btn-sm text-white">💰 Cajero</a>
+                        <form asp-action="Delete" asp-route-id="@item.Id" method="post" style="display:inline;">
+                            <button type="submit" class="btn btn-danger btn-sm" onclick="return confirm('¿Cerrar cuenta?')">Eliminar</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,340 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\controllers\\cuentacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\controllers\\cuentacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\views\\persona\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\views\\persona\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\views\\cuenta\\transaccion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\views\\cuenta\\transaccion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\views\\cuenta\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\views\\cuenta\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\views\\cuenta\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\views\\cuenta\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\controllers\\personacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\controllers\\personacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\views\\persona\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\views\\persona\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\models\\cuentabancaria.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\models\\cuentabancaria.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\controllers\\estudiantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\controllers\\estudiantecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\views\\persona\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\views\\persona\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\views\\persona\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\views\\persona\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\views\\estudiante\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\views\\estudiante\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\views\\estudiante\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\views\\estudiante\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|c:\\users\\ingri\\source\\repos\\crudweb\\crudweb\\views\\estudiante\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6257130A-27E8-5817-13DB-F06960894B2A}|CrudWeb\\CrudWeb.csproj|solutionrelative:crudweb\\views\\estudiante\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Persona\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudWeb\\Views\\Persona\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Persona\\Index.cshtml",
+              "RelativeToolTip": "CrudWeb\\Views\\Persona\\Index.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T15:06:27.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CuentaController.cs",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Controllers\\CuentaController.cs",
+              "RelativeDocumentMoniker": "CrudWeb\\Controllers\\CuentaController.cs",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Controllers\\CuentaController.cs",
+              "RelativeToolTip": "CrudWeb\\Controllers\\CuentaController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAUwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T15:17:09.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Cuenta\\Index.cshtml",
+              "RelativeDocumentMoniker": "CrudWeb\\Views\\Cuenta\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Cuenta\\Index.cshtml",
+              "RelativeToolTip": "CrudWeb\\Views\\Cuenta\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T14:33:56.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Persona\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CrudWeb\\Views\\Persona\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Persona\\Delete.cshtml",
+              "RelativeToolTip": "CrudWeb\\Views\\Persona\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T01:17:16.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Cuenta\\Create.cshtml",
+              "RelativeDocumentMoniker": "CrudWeb\\Views\\Cuenta\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Cuenta\\Create.cshtml",
+              "RelativeToolTip": "CrudWeb\\Views\\Cuenta\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T14:40:42.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Transaccion.cshtml",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Cuenta\\Transaccion.cshtml",
+              "RelativeDocumentMoniker": "CrudWeb\\Views\\Cuenta\\Transaccion.cshtml",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Cuenta\\Transaccion.cshtml",
+              "RelativeToolTip": "CrudWeb\\Views\\Cuenta\\Transaccion.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T14:48:43.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "CrudWeb\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "CrudWeb\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:32:00.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PersonaController.cs",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Controllers\\PersonaController.cs",
+              "RelativeDocumentMoniker": "CrudWeb\\Controllers\\PersonaController.cs",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Controllers\\PersonaController.cs",
+              "RelativeToolTip": "CrudWeb\\Controllers\\PersonaController.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAH4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T01:31:25.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "CrudWeb\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "CrudWeb\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T14:42:10.714Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "CrudWeb\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "CrudWeb\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T14:57:38.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CrudWeb\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CrudWeb\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:04:38.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CuentaBancaria.cs",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Models\\CuentaBancaria.cs",
+              "RelativeDocumentMoniker": "CrudWeb\\Models\\CuentaBancaria.cs",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Models\\CuentaBancaria.cs",
+              "RelativeToolTip": "CrudWeb\\Models\\CuentaBancaria.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAswBIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T14:00:01.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Program.cs",
+              "RelativeDocumentMoniker": "CrudWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Program.cs",
+              "RelativeToolTip": "CrudWeb\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T13:25:48.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EstudianteController.cs",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Controllers\\EstudianteController.cs",
+              "RelativeDocumentMoniker": "CrudWeb\\Controllers\\EstudianteController.cs",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Controllers\\EstudianteController.cs",
+              "RelativeToolTip": "CrudWeb\\Controllers\\EstudianteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T01:25:45.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Persona\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CrudWeb\\Views\\Persona\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Persona\\Edit.cshtml",
+              "RelativeToolTip": "CrudWeb\\Views\\Persona\\Edit.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T01:23:38.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Persona\\Create.cshtml",
+              "RelativeDocumentMoniker": "CrudWeb\\Views\\Persona\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Persona\\Create.cshtml",
+              "RelativeToolTip": "CrudWeb\\Views\\Persona\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwBwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T01:15:10.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Estudiante\\Delete.cshtml",
+              "RelativeDocumentMoniker": "CrudWeb\\Views\\Estudiante\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Estudiante\\Delete.cshtml",
+              "RelativeToolTip": "CrudWeb\\Views\\Estudiante\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T00:54:38.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Estudiante\\Edit.cshtml",
+              "RelativeDocumentMoniker": "CrudWeb\\Views\\Estudiante\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Estudiante\\Edit.cshtml",
+              "RelativeToolTip": "CrudWeb\\Views\\Estudiante\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T00:41:14.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Estudiante\\Create.cshtml",
+              "RelativeDocumentMoniker": "CrudWeb\\Views\\Estudiante\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ingri\\source\\repos\\CrudWeb\\CrudWeb\\Views\\Estudiante\\Create.cshtml",
+              "RelativeToolTip": "CrudWeb\\Views\\Estudiante\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T00:39:23.47Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

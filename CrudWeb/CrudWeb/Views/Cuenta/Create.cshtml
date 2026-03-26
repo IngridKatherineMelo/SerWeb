@@ -1,0 +1,20 @@
+﻿@model CrudWeb.Models.CuentaBancaria
+
+<div class="container mt-4">
+    <h4>🏦 Abrir Nueva Cuenta</h4>
+    <hr />
+    <form asp-action="Create">
+        <div class="mb-3">
+            <label class="form-label">Titular:</label>
+            <select asp-for="PersonaId" class="form-control" asp-items="ViewBag.PersonaId">
+                <option value="">-- Seleccione una persona --</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Saldo Inicial:</label>
+            <input asp-for="Saldo" class="form-control" type="number" step="0.01" />
+        </div>
+        <button type="submit" class="btn btn-primary">Guardar Cuenta</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </form>
+</div>

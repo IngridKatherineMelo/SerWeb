@@ -1,0 +1,27 @@
+﻿@model CrudWeb.Models.CuentaBancaria
+
+<div class="container mt-4">
+    <div class="card shadow-sm mx-auto" style="max-width: 400px;">
+        <div class="card-header bg-dark text-white text-center">
+            <h4>Cajero Automático</h4>
+        </div>
+        <div class="card-body text-center">
+            <h5>@Model.Persona?.Nombre</h5>
+            <h3 class="text-success">@Model.Saldo.ToString("C")</h3>
+            <hr />
+            <form asp-action="Transaccion">
+                <input type="hidden" name="id" value="@Model.Id" />
+                <div class="mb-3">
+                    <input type="number" name="monto" class="form-control text-center" placeholder="Monto" step="0.01" required />
+                </div>
+                <div class="d-grid gap-2">
+                    <button type="submit" name="tipo" value="Deposito" class="btn btn-success">Ingresar Plata</button>
+                    <button type="submit" name="tipo" value="Retiro" class="btn btn-warning">Retirar Plata</button>
+                </div>
+            </form>
+        </div>
+        <div class="card-footer text-center">
+            <a asp-action="Index">Volver al listado</a>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\CrudWeb",
+    "\\CrudWeb\\Controllers",
+    "\\CrudWeb\\Data",
+    "\\CrudWeb\\Migrations",
+    "\\CrudWeb\\Models",
+    "\\CrudWeb\\Views",
+    "\\CrudWeb\\Views\\Estudiante",
+    "\\CrudWeb\\Views\\Persona"
+  ],
+  "SelectedNode": "\\CrudWeb.slnx",
+  "PreviewInSolutionExplorer": false
+}
